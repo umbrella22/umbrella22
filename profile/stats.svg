@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Sky&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 1134, Total Commits  (last year) : 1263, Total PRs: 52, Total Issues: 23, Contributed to (last year): 4</desc>
+        <title id="titleId">Sky&#39;s GitHub Stats, Rank: A</title>
+        <desc id="descId">Total Stars Earned: 1134, Total Commits  (last year) : 1276, Total PRs: 62, Total Issues: 23, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 63.057231971358995;
+        stroke-dashoffset: 59.05696380931543;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          A-
+          A
         </text>
       
         </g>
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >52</text>
+      >62</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
